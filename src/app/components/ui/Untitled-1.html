@@ -1,0 +1,64 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>AGRIBOT-AN INTELLIGENT CHATBOT FOR FARMERS WITH CROP AND DISEASE PREDICTION </title>
+    <style>
+        body {
+            font-family: Arial;
+            background-image: url('https://indiaforensic.com/certifications/wp-content/uploads/2017/01/agriculture.jpg');
+            background-position: center;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            height: 100vh;
+        }
+        .login-box {
+            background: rgba(255, 255, 255, 0.9);
+            padding: 80px;
+            border-radius: 60px;
+            text-align: center;
+        }
+        input {
+            width: 90%;
+            padding: 10px;
+            margin: 10px 0;
+            border-radius: 6px;
+            border: 1px solid #ccc;
+        }
+        button {
+            padding: 10px 20px;
+            border: none;
+            background: #4CAF50;
+            color: lightblue;
+            border-radius: 6px;
+            cursor: pointer;
+        }
+        button:hover {
+            background: #3a923f;
+        }
+    </style>
+</head>
+<body>
+    <div class="login-box">
+        <h2>Login</h2>
+        <input type="email" id="email" placeholder="Email"><br>
+        <input type="password" id="password" placeholder="Password"><br>
+        <button onclick="login()">Login</button>
+    </div>
+
+    <script>
+        function login() {
+            let email = document.getElementById("email").value;
+            let password = document.getElementById("password").value;
+
+            // Simple check (hardcoded)
+            if(email === "sahanagummadi07@gmail.com" && password === "sahana@2005") {
+                alert("Login Successful!");
+                window.location.href = "";
+            } else {
+                alert("Invalid email or password!");
+            }
+        }
+    </script>
+</body>
+</html>
